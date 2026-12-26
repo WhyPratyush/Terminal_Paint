@@ -1,0 +1,22 @@
+# Compiled binaries
+paint
+*.out
+*.exe
+
+# Object files & libraries
+*.o
+*.a
+*.so
+*.dylib
+
+# Debug symbols & dumps
+*.dSYM/
+core
+core.*
+vgcore.*
+
+# Editor / OS junk
+.vscode/
+.DS_Store
+*.swp
+*~
